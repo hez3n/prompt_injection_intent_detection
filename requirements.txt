@@ -1,6 +1,7 @@
 accelerate==1.16.0
 datasets==5.2.0
 evaluate==0.4.6
+gensim==4.4.0
 ipykernel==7.3.0
 jupyter==1.1.1
 matplotlib==3.11.1
